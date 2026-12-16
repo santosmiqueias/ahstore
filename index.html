@@ -321,7 +321,7 @@ const wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
 const P=[
 {id:"kit3",n:"Kit 3 capas de silicone",c:"Capas",img:"promo-3cases",t:"Promoção de dezembro",o:[["Android e iPhone até 16 Pro Max",20],["iPhone 17 em diante",28]],d:["3 capas de silicone, escolha as cores na loja","Oferta válida somente na loja física"]},
 {id:"capas",n:"Capas variadas",c:"Capas",img:"parede-cases",from:9,o:[["Informar modelo no atendimento",null]],d:["Capas a partir de R$ 9,00","Vários modelos e cores na parede da loja","Informe o modelo do seu celular"]},
-{id:"magsafe",n:"Capa Silicone Case MagSafe",c:"Capas",img:"magsafe",o:[["Consultar modelo",null]],d:["Silicone com ímã MagSafe","Várias cores","Informe o modelo do seu iPhone"]},
+{id:"safira",n:"Silicone Case MagSafe com safira",c:"Capas",img:"safira-13-14",t:"Novo",o:[["iPhone 13/14",30,"safira-13-14"],["iPhone 15",30,"safira-15"],["iPhone 15 Pro Max",30,"safira-15pm"],["iPhone 18 Pro Max",30,"safira-18pm"],["Outro modelo",null,"magsafe"]],d:["Silicone com ímã MagSafe","Aros com safira na proteção das lentes","Cores como branco, rosa, preto, lilás, azul-marinho e pink, conforme o modelo","Informe a cor desejada no pedido"]},
 {id:"rosa",n:"Capa de silicone com proteção de câmera",c:"Capas",img:"case-rosa",o:[["Consultar modelo",null]],d:["Silicone com aros de proteção nas lentes","Cores variadas"]},
 {id:"transp",n:"Capa transparente",c:"Capas",img:"capa-transparente",o:[["Consultar modelo",null]],d:["Transparente, mostra a cor do aparelho","Bordas de proteção"]},
 {id:"gear4",n:"Capa Gear4 Crystal Palace",c:"Capas",img:"gear4",o:[["Consultar modelo",null]],d:["Proteção contra impacto","Compatível com MagSafe"]},
@@ -333,10 +333,12 @@ const P=[
 {id:"power",n:"Power bank Peining 10.000 mAh",c:"Energia",img:"powerbank",from:79.9,o:[["Consultar modelo",null]],d:["Capacidade de 10.000 mAh","Carregamento rápido de até 22,5 W","Compacto, fácil de levar"]},
 {id:"hrebos",n:"Carregador Hrebos 30 W e cabos",c:"Energia",img:"hrebos",o:[["Carregador 30 W",null],["Cabo 27 W",null],["Cabo 100 W",null]],d:["Carregador de 30 W","Cabos de 27 W e 100 W"]},
 {id:"m10",n:"Fone sem fio M10",c:"Áudio e relógios",img:"fone-m10",o:[["Consultar cor",null]],d:["Fone true wireless com estojo","Indicador digital de bateria"]},
-{id:"beio",n:"Smartwatch Beio Mini",c:"Áudio e relógios",img:"beio-mini",o:[["Consultar cor",null]],d:["Smartwatch compacto","Acompanha pulseiras extras"]},
+{id:"be10",n:"Smartwatch BE10 Mini",c:"Áudio e relógios",img:"be10-mini",t:"Pulsos finos",o:[["38 mm",180]],d:["Caixa de 38 mm, perfeito para pulsos finos","Tela AMOLED","Marca Benedo"]},
+{id:"t800",n:"Smartwatch T800 Ultra",c:"Áudio e relógios",img:"t800",t:"Novo",o:[["44 mm · preto",140]],d:["Caixa de 44 mm","Tela grande de 2,01 polegadas","Com NFC"]},
 {id:"casio",n:"Relógio Casio",c:"Áudio e relógios",img:"casio",o:[["Consultar modelo",null]],d:["Relógio analógico com pulseira de aço","Mostrador quadrado"]},
 {id:"mini",n:"Mini perfume árabe 35 ml",c:"Perfumes",img:"mini-perfume",t:"R$ 29,99",o:[["Consultar fragrância",29.99]],d:["Frasco de 35 ml, ideal para levar","Aromas marcantes inspirados em perfumes árabes"]},
 {id:"asad",n:"Perfume Asad Lattafa",c:"Perfumes",img:"asad-pai-filho",o:[["Pai · 100 ml",null],["Filho · 30 ml",null]],d:["Perfume árabe Lattafa","Versões de 100 ml e 30 ml"]},
+{id:"arabe30",n:"Perfume árabe 30 ml",c:"Perfumes",img:"yara-candy",t:"Novo",o:[["Yara Candy",95,"yara-candy"],["Yara",95,"yara"],["Khamrah Dukhan",95,"khamrah"]],d:["Perfumes árabes Lattafa em frasco de 30 ml","Qualquer uma das fragrâncias por R$ 95,00"]},
 {id:"kit",n:"Kit presente premium",c:"Presentes",img:"kit-presente",o:[["Montar kit",null]],d:["Capa MagSafe, fone e smartwatch","Monte o seu presente com a equipe"]}
 ];
 const FEED=["promo-3cases","bf-3cases","mini-perfume","powerbank","iphone18","kit-presente","logo","onde","metadinha","peliculas-camera"];
@@ -358,7 +360,7 @@ $("#feed").innerHTML=FEED.map(f=>`<a href="https://www.instagram.com/ahstore_the
 
 function renderCats(){$("#cats").innerHTML=CATS.map(c=>`<button class="chip" aria-pressed="${c===cat}" data-c="${c}">${c}</button>`).join("")}
 function priceHtml(x){const v=low(x);if(v==null)return `<span class="ask">Consulte o preço</span>`;
-  const many=x.from!=null||x.o.filter(o=>o[1]!=null).length>1;return `<div class="price">${many?"<small>a partir de </small>":""}${brl(v)}</div>`}
+  const many=x.from!=null||new Set(x.o.map(o=>o[1]).filter(v=>v!=null)).size>1;return `<div class="price">${many?"<small>a partir de </small>":""}${brl(v)}</div>`}
 function renderGrid(){
   const q=$("#q").value.trim().toLowerCase(),so=$("#sort").value;
   let L=P.filter(x=>(cat==="Todos"||x.c===cat)&&(x.n+" "+x.c+" "+x.d.join(" ")).toLowerCase().includes(q));
@@ -372,7 +374,7 @@ function renderGrid(){
 }
 function openProduct(id){
   const x=find(id),dlg=$("#dlg");let k=0;
-  const draw=()=>{dlg.innerHTML=`<div class="pd"><img src="img/${x.img}.jpg" alt="${x.n}">
+  const draw=()=>{dlg.innerHTML=`<div class="pd"><img src="img/${x.o[k][2]||x.img}.jpg" alt="${x.n}">
 <div class="body"><span style="color:var(--mut)">${x.c}</span><h3>${x.n}</h3>${priceHtml(x)}
 <div class="opts">${x.o.map((o,i)=>`<button data-k="${i}" aria-pressed="${i===k}"><span>${o[0]}</span><b>${o[1]!=null?brl(o[1]):(x.from!=null?"a partir de "+brl(x.from):"consultar")}</b></button>`).join("")}</div>
 <ul>${x.d.map(t=>`<li>${t}</li>`).join("")}</ul>
@@ -395,7 +397,7 @@ function renderBag(){
     return {b,x,o}});
   $("#count").textContent=n;$("#total").textContent=brl(tot);
   $("#totNote").textContent=ask?`+ ${ask} ${ask>1?"itens":"item"} com preço a consultar`:"";
-  $("#items").innerHTML=cart.length?lines.map(({b,x,o},i)=>`<div class="it"><img src="img/${x.img}.jpg" alt="">
+  $("#items").innerHTML=cart.length?lines.map(({b,x,o},i)=>`<div class="it"><img src="img/${o[2]||x.img}.jpg" alt="">
 <div><strong>${x.n}</strong><small>${o[0]} · ${o[1]!=null?brl(o[1]):"preço a consultar"}</small></div>
 <div class="qty"><button data-i="${i}" data-d="-1" aria-label="Diminuir">−</button><span>${b.q}</span><button data-i="${i}" data-d="1" aria-label="Aumentar">+</button></div></div>`).join(""):`<div class="empty">Sua sacola está vazia.<br>Escolha um produto para começar.</div>`;
   const nome=$("#nome").value.trim(),ent=$("#entrega").value;
