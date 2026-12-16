@@ -131,6 +131,7 @@ header{position:sticky;top:0;z-index:20;background:var(--k);color:#fff}
 .ban p{margin:0;color:#c9d2e6}
 .ban .fr{font:600 15px Inter,sans-serif;color:#fff;background:#ffffff1c;border-radius:999px;padding:6px 14px}
 .ban img{width:100%;height:100%;object-fit:cover;align-self:stretch;-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%);mask-image:linear-gradient(90deg,transparent,#000 30%)}
+.ban img.cut{object-fit:contain;padding:28px 24px 28px 0;-webkit-mask-image:none;mask-image:none;filter:drop-shadow(0 24px 30px #0007)}
 @media(max-width:900px){.duo{grid-template-columns:1fr}}
 @media(max-width:520px){.ban{grid-template-columns:1fr;min-height:0}.ban img{order:-1;aspect-ratio:16/10;-webkit-mask-image:linear-gradient(0deg,transparent,#000 35%);mask-image:linear-gradient(0deg,transparent,#000 35%)}}
 /* promo */
@@ -313,7 +314,7 @@ dialog::backdrop{background:#000c;backdrop-filter:blur(4px)}
 </div></section>
 
 <section class="band pad" style="padding-top:0"><div class="wrap duo">
-<div class="ban"><div class="tx"><h3>Perfumes árabes</h3><p>Lattafa, Yara, Asad, Bharara e outras fragrâncias marcantes.</p><span class="fr" id="frPerf"></span><button class="btn wh" data-cat="Perfumes">Ver perfumes</button></div><img src="img/yara.jpg" alt="Perfume Lattafa Yara" loading="lazy"></div>
+<div class="ban"><div class="tx"><h3>Perfumes árabes</h3><p>Lattafa, Yara, Asad, Bharara e outras fragrâncias marcantes.</p><span class="fr" id="frPerf"></span><button class="btn wh" data-cat="Perfumes">Ver perfumes</button></div><img class="cut" src="img/lattafa/badee-noble-blush-cut.png" alt="Perfume Lattafa Badee Al Oud Noble Blush" loading="lazy"></div>
 <div class="ban two"><div class="tx"><h3>Smartwatches</h3><p>Modelos Ultra, Mini e Pro, com pulseiras extras.</p><span class="fr" id="frRel"></span><button class="btn wh" data-cat="Relógios">Ver relógios</button></div><img src="img/t800.jpg" alt="Smartwatch T800 Ultra" loading="lazy"></div>
 </div></section>
 
@@ -454,10 +455,10 @@ const P=[
 {id:"casio",n:"Relógio Casio",c:"Relógios",img:"casio-prata",o:[["Prata · WR 50M",89.99,"casio-prata"],["Preto quadrado",null,"casio"]],d:["Pulseira de aço e calendário","Modelo prata por R$ 89,99 ou 4x de R$ 30,00","Modelo preto quadrado: consultar preço"]},
 {id:"mini",n:"Mini perfume árabe 35 ml",c:"Perfumes",img:"mini-perfume",t:"R$ 29,99",o:[["Consultar fragrância",29.99]],d:["Frasco de 35 ml, ideal para levar","Aromas marcantes inspirados em perfumes árabes"]},
 {id:"arabe30",n:"Perfume árabe 30 ml",c:"Perfumes",img:"yara-candy",t:"Novo",o:[["Yara Candy",95,"yara-candy"],["Yara",95,"yara"],["Khamrah Dukhan",95,"khamrah"]],d:["Perfumes árabes Lattafa em frasco de 30 ml","Qualquer uma das fragrâncias por R$ 95,00"]},
-{id: "asad", n: "Lattafa Asad", c: "Perfumes", img: "asad-pai-filho", o: [["Asad", 250, "cat/asad-cat"], ["Asad Filho · 30 ml", null, "asad-pai-filho"]], d: ["Perfume árabe Lattafa"]},
-{id: "yaracat", n: "Lattafa Yara", c: "Perfumes", img: "yara", o: [["Unidade", 290]], d: ["Perfume árabe"]},
-{id: "amethyst", n: "Amethyst", c: "Perfumes", img: "cat/amethyst", o: [["Unidade", 290]], d: ["Perfume árabe"]},
-{id: "badee", n: "Badee Al Oud", c: "Perfumes", img: "cat/badee", o: [["Unidade", 305]], d: ["Perfume árabe"]},
+{id: "asad", n: "Lattafa Asad", c: "Perfumes", img: "lattafa/asad", o: [["Asad · 100 ml", 250, "lattafa/asad"], ["Asad Filho · 30 ml", null, "asad-pai-filho"]], d: ["Perfume árabe Lattafa, frasco preto com detalhes dourados","Eau de parfum"]},
+{id: "yaracat", n: "Lattafa Yara", c: "Perfumes", img: "lattafa/yara", o: [["Unidade", 290]], d: ["Perfume árabe Lattafa","Eau de parfum 100 ml"]},
+{id: "amethyst", n: "Lattafa Badee Al Oud Amethyst", c: "Perfumes", img: "lattafa/amethyst", o: [["Unidade", 290]], d: ["Perfume árabe Lattafa","Eau de parfum 100 ml"]},
+{id: "badee", n: "Lattafa Badee Al Oud Noble Blush", c: "Perfumes", img: "lattafa/badee-noble-blush", o: [["Unidade", 305]], d: ["Perfume árabe Lattafa","Eau de parfum 100 ml"]},
 {id: "bharara", n: "Bharara King", c: "Perfumes", img: "cat/bharara", o: [["Unidade", 420]], d: ["Perfume árabe"]},
 {id: "alameed", n: "Al Ameed", c: "Perfumes", img: "cat/alameed", o: [["Unidade", 285]], d: ["Perfume árabe"]},
 {id: "ghala", n: "Ghala", c: "Perfumes", img: "cat/ghala", o: [["Unidade", 240]], d: ["Perfume árabe"]},
