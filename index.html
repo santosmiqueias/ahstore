@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AH Store loja</title>
+<meta name="claude:search" content="Loja online da AH Store, acessórios, celulares e assistência em Teresina, com fotos reais dos produtos do Instagram @ahstore_the. O visitante vê capas, películas, carregadores, fones, relógios e perfumes, monta a sacola e envia o pedido pelo WhatsApp, ou abre o catálogo da loja no WhatsApp. Visual preto com azul elétrico, como os posts da loja.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0a0b0f);--ink:light-dark(#0b0c10,#eef0f5);--soft:light-dark(#f2f3f6,#15171d);
+--line:light-dark(#e3e5ea,#262a33);--mut:light-dark(#596070,#a2a9b6);
+--k:#050507;--k2:#101218;--b:#2f6bf0;--b2:#1f54cc;--wa:#25d366}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:110px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,Inter,sans-serif;font-weight:800;line-height:1.05;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.6vw,42px)}
+a{color:inherit}button{font:inherit;cursor:pointer;color:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto}
+.pad{padding-inline:max(4vw,16px)}
+.band{padding-block:clamp(44px,6vw,88px)}
+.lead{color:var(--mut);font-size:17px;max-width:38em;margin:12px 0 0}
+/* topo */
+.ann{background:var(--b);color:#fff;font-size:14px;font-weight:500;text-align:center;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:var(--k);color:#fff;border-bottom:1px solid #ffffff14}
+header .wrap{display:flex;align-items:center;gap:18px;padding-block:10px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:30px;height:40px;flex:none}
+.logo b{font:900 22px Montserrat,sans-serif;letter-spacing:-.01em;line-height:1}
+.logo b span{color:var(--b)}
+.logo small{display:block;font:600 10px Montserrat,sans-serif;color:#a2a9b6;margin-top:3px}
+nav{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}
+nav a{text-decoration:none;padding:10px 12px;border-radius:10px;font-weight:500;color:#d4d8e0}
+nav a:hover{background:#ffffff12;color:#fff}
+.hb{display:flex;align-items:center;gap:8px;border:0;border-radius:12px;min-height:44px;padding:0 16px;font-weight:600;text-decoration:none;color:#fff;background:var(--b)}
+.hb .n{background:#fff;color:var(--k);border-radius:999px;min-width:22px;padding:0 6px;font-size:13px;text-align:center}
+.hb svg{width:20px;height:20px}
+@media(max-width:900px){nav{display:none}.logo{margin-right:auto}header .wrap{flex-wrap:nowrap}}
+@media(max-width:480px){.logo small{display:none}.hb{padding:0 12px}}
+/* hero */
+.hero{background:var(--k);color:#fff;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:auto -10% -40% 30%;height:80%;border:3px solid var(--b);border-radius:50%;opacity:.5;transform:rotate(-12deg)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding-block:clamp(36px,5vw,76px)}
+.hero h1{font-size:clamp(40px,5.8vw,68px);margin:14px 0 18px;font-weight:900}
+.hero h1 span{display:block;font-size:.42em;font-weight:600;letter-spacing:.01em;color:#a2a9b6;margin-bottom:12px}
+.hero p{font-size:18px;color:#c3c8d2;max-width:30em;margin:0 0 26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid transparent}
+.btn svg{width:20px;height:20px}
+.btn.b{background:var(--b);color:#fff}.btn.b:hover{background:var(--b2)}
+.btn.w{background:var(--wa);color:#05240f}
+.btn.g{border-color:#ffffff40;color:#fff}
+.addr{display:flex;gap:8px;align-items:center;color:#a2a9b6;font-size:15px;margin-top:26px}
+.addr svg{width:18px;height:18px;color:var(--b);flex:none}
+.collage{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:12px;aspect-ratio:1.05}
+.collage img{width:100%;height:100%;object-fit:cover;border-radius:18px}
+.collage img:first-child{grid-row:span 2;object-position:center top}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+/* selos */
+.perks{border-bottom:1px solid var(--line)}
+.perks .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;padding-block:22px}
+.perk{display:flex;gap:12px;align-items:center}
+.perk svg{width:34px;height:34px;flex:none;color:var(--b)}
+.perk b{display:block;font-weight:600}.perk span{color:var(--mut);font-size:14px}
+/* promo */
+.promo{background:linear-gradient(180deg,#e9f0ff,#d6e3ff);color:#0b0c10}
+:root[data-theme=dark] .promo{background:linear-gradient(180deg,#0f1b3d,#0a1230);color:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .promo{background:linear-gradient(180deg,#0f1b3d,#0a1230);color:#fff}}
+.promo .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.promo img{border-radius:20px;box-shadow:0 20px 50px #0b1a4a40;width:100%;max-width:400px;justify-self:center}
+.eyebrow{font:700 14px Montserrat,sans-serif;color:var(--b)}
+.prices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:22px 0}
+.prices div{background:#ffffffb0;border-radius:16px;padding:16px}
+:root[data-theme=dark] .prices div{background:#ffffff12}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .prices div{background:#ffffff12}}
+.prices b{display:block;font:900 clamp(30px,4vw,40px) Montserrat,sans-serif;color:var(--b);margin-top:4px}
+.small{font-size:14px;opacity:.8}
+@media(max-width:760px){.promo .wrap{grid-template-columns:1fr}}
+/* produtos */
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 22px}
+.chip{border:1px solid var(--line);background:transparent;border-radius:999px;min-height:44px;padding:0 16px;font-weight:500}
+.chip[aria-pressed=true]{background:var(--k);border-color:var(--k);color:#fff}
+:root[data-theme=dark] .chip[aria-pressed=true]{background:var(--b);border-color:var(--b)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .chip[aria-pressed=true]{background:var(--b);border-color:var(--b)}}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;min-height:44px;padding:8px 12px}
+#q{flex:1 1 240px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:20px}
+.card{border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;background:var(--bg);transition:box-shadow .2s,transform .2s}
+.card:hover{box-shadow:0 14px 34px #0000001f;transform:translateY(-2px)}
+.pic{aspect-ratio:1;position:relative;border:0;padding:0;width:100%;background:var(--soft);overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;top:12px;left:12px;background:var(--b);color:#fff;font-size:13px;font-weight:600;border-radius:8px;padding:4px 9px}
+.info{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.info .c{color:var(--mut);font-size:13px}
+.info h3{font:700 17px Montserrat,sans-serif;letter-spacing:-.01em;line-height:1.25}
+.price{font:800 24px Montserrat,sans-serif}
+.price small{font:500 14px Inter,sans-serif;color:var(--mut)}
+.ask{font:600 16px Inter,sans-serif;color:var(--b)}
+.go{margin-top:auto;background:var(--k);color:#fff;border:0;border-radius:12px;min-height:46px;font-weight:600}
+:root[data-theme=dark] .go{background:#fff;color:var(--k)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .go{background:#fff;color:var(--k)}}
+.go:hover{background:var(--b)!important;color:#fff!important}
+.empty{grid-column:1/-1;padding:48px;text-align:center;color:var(--mut)}
+/* celulares */
+.cel{background:var(--k);color:#fff}
+.cel .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+.cel .lead{color:#b9bfca}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:24px 0}
+.svc div{border:1px solid #ffffff24;border-radius:14px;padding:14px 16px}
+.svc b{display:block}.svc span{color:#a2a9b6;font-size:14px}
+.cel img{border-radius:20px;width:100%;max-width:420px;justify-self:center}
+@media(max-width:760px){.cel .wrap{grid-template-columns:1fr}}
+/* loja física */
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.photos img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px}
+.facts{display:grid;gap:14px;margin:24px 0}
+.fact{display:flex;gap:14px;align-items:flex-start}
+.fact svg{width:24px;height:24px;color:var(--b);flex:none;margin-top:2px}
+.fact b{display:block}
+.fact span,.fact a{color:var(--mut)}
+@media(max-width:760px){.visit .wrap{grid-template-columns:1fr}}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:28px}
+.q{background:var(--soft);border-radius:18px 18px 18px 4px;padding:18px 20px;font-size:17px}
+.q small{display:block;color:var(--mut);font-size:13px;margin-top:8px}
+/* instagram */
+.ig{background:var(--k);color:#fff}
+.ighead{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:26px}
+.prof{display:flex;align-items:center;gap:16px}
+.av{width:72px;height:72px;border-radius:50%;padding:3px;background:linear-gradient(45deg,#f9a825,#e91e63,#7b1fa2);flex:none}
+.av img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center 30%;border:3px solid var(--k)}
+.feed{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr));gap:8px}
+.feed a{display:block;border-radius:10px;overflow:hidden;aspect-ratio:4/5}
+.feed img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.feed a:hover img{transform:scale(1.04)}
+footer{background:#000;color:#9aa1ad;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px 32px;flex-wrap:wrap;padding-block:30px}
+footer b{color:#fff}
+/* sacola e produto */
+.dim{position:fixed;inset:0;background:#000a;z-index:30;display:none}.dim.on{display:block}
+aside{position:fixed;top:0;right:0;height:100%;width:min(440px,100%);background:var(--bg);z-index:31;transform:translateX(100%);transition:transform .25s;display:flex;flex-direction:column}
+aside.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}
+.dh h3{font-size:22px}
+.x{background:var(--soft);border:0;border-radius:12px;font-size:24px;width:44px;height:44px;line-height:1}
+.items{flex:1;overflow:auto;padding:8px 20px}
+.it{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.it img{width:64px;height:64px;border-radius:12px;object-fit:cover}
+.it small{color:var(--mut);display:block}
+.qty{display:flex;align-items:center;gap:4px;border:1px solid var(--line);border-radius:10px}
+.qty button{width:34px;height:36px;border:0;background:transparent;font-weight:700}
+.df{padding:16px 20px;border-top:1px solid var(--line);display:grid;gap:10px}
+.tot{display:flex;justify-content:space-between;align-items:baseline;font:800 22px Montserrat,sans-serif}
+.tot small{font:500 13px Inter,sans-serif;color:var(--mut);display:block;text-align:right}
+.send{background:var(--wa);color:#05240f;border:0;border-radius:12px;min-height:52px;font-weight:700;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:8px}
+.send svg{width:22px;height:22px}
+.send[aria-disabled=true]{opacity:.5;pointer-events:none}
+.link{background:transparent;border:0;color:var(--mut);text-decoration:underline;min-height:40px}
+dialog{border:0;border-radius:22px;padding:0;width:min(900px,calc(100% - 24px));background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:#000b}
+.pd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);position:relative}
+.pd>img{width:100%;height:100%;object-fit:cover;min-height:320px;max-height:560px}
+.pd .body{padding:28px;display:flex;flex-direction:column;gap:12px}
+.pd .body h3{font-size:26px}
+.pd ul{margin:0;padding-left:18px;color:var(--mut)}
+.opts{display:grid;gap:8px}
+.opts button{display:flex;justify-content:space-between;gap:12px;text-align:left;border:1px solid var(--line);background:transparent;border-radius:12px;min-height:48px;padding:8px 14px}
+.opts button[aria-pressed=true]{border:2px solid var(--b)}
+.opts b{white-space:nowrap}
+.pd .x{position:absolute;top:12px;right:12px;background:#ffffffe0;color:#000}
+@media(max-width:700px){.pd{grid-template-columns:1fr}.pd>img{min-height:0;aspect-ratio:1}}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--k);color:#fff;padding:12px 20px;border-radius:12px;z-index:50;font-weight:500;opacity:0;pointer-events:none;transition:opacity .2s;box-shadow:0 8px 24px #0005}
+.toast.on{opacity:1}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="ann">Promoção de dezembro: 3 capas de silicone por R$ 20,00 · válida na loja física</div>
+<header class="pad">
+<div class="wrap">
+<a class="logo" href="#top" aria-label="AH Store, início">
+<svg viewBox="0 0 30 40" fill="none"><rect x="3" y="2" width="24" height="36" rx="5" stroke="#fff" stroke-width="3"/><path d="M11 3.5h8" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M3 30v3a5 5 0 0 0 5 5h14a5 5 0 0 0 5-5v-3" stroke="#2f6bf0" stroke-width="3"/></svg>
+<div><b>AH <span>STORE</span></b><small>Acessórios, celulares e assistência</small></div>
+</a>
+<nav aria-label="Principal"><a href="#produtos">Produtos</a><a href="#promocao">Promoção</a><a href="#celulares">Celulares e assistência</a><a href="#loja">Loja física</a></nav>
+<button class="hb" id="openBag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Sacola <span class="n" id="count">0</span></button>
+</div>
+</header>
+
+<section class="hero pad" id="top">
+<div class="wrap">
+<div>
+<h1><span>AH STORE · Teresina, PI</span>A loja completa para você.</h1>
+<p>Capas, películas, carregadores, fones, relógios e perfumes, além de celulares e assistência. Escolha aqui e finalize com a gente pelo WhatsApp.</p>
+<div class="cta">
+<a class="btn b" href="#produtos">Ver produtos</a>
+<a class="btn g" href="https://wa.me/c/558694907832" target="_blank" rel="noopener">Catálogo no WhatsApp</a>
+<a class="btn w" id="heroWa" href="https://wa.me/558694907832" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>Chamar no WhatsApp</a>
+</div>
+<div class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Av. Celso Pinheiro, 206 · Cristo Rei · Teresina, PI</div>
+</div>
+<div class="collage">
+<img src="img/equipe.jpg" alt="Equipe da AH Store em frente à parede de capinhas da loja">
+<img src="img/case-rosa.jpg" alt="Capa de silicone rosa com proteção de câmera">
+<img src="img/peliculas-camera.jpg" alt="Películas de câmera coloridas para iPhone Pro Max">
+</div>
+</div>
+</section>
+
+<section class="perks pad"><div class="wrap">
+<div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><div><b>Produtos de qualidade</b><span>Acessórios selecionados</span></div></div>
+<div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><div><b>Compra segura</b><span>Atendimento direto com a loja</span></div></div>
+<div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><div><b>Atendimento humano</b><span>Pelo WhatsApp ou na loja</span></div></div>
+<div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M10 21v-6h4v6"/></svg><div><b>Loja física</b><span>Cristo Rei, Teresina</span></div></div>
+</div></section>
+
+<section class="promo band pad" id="promocao"><div class="wrap">
+<img src="img/promo-3cases.jpg" alt="Arte da promoção de dezembro: 3 cases de silicone">
+<div>
+<span class="eyebrow">Promoção de dezembro</span>
+<h2 style="margin-top:8px">3 capas de silicone por um preço só</h2>
+<div class="prices">
+<div>Android e iPhone até o 16 Pro Max<b>R$ 20,00</b></div>
+<div>Da linha iPhone 17 em diante<b>R$ 28,00</b></div>
+</div>
+<p class="small" style="margin:0 0 20px">Oferta válida somente na loja física: Av. Celso Pinheiro, 206, Cristo Rei, Teresina.</p>
+<button class="btn b" id="promoBtn">Reservar meu kit</button>
+</div>
+</div></section>
+
+<section class="band pad" id="produtos">
+<div class="wrap">
+<h2>Produtos</h2>
+<p class="lead">Itens divulgados no Instagram da loja. Onde não há preço publicado, consulte pelo WhatsApp: a mensagem já sai pronta. Veja também o <a href="https://wa.me/c/558694907832" target="_blank" rel="noopener" style="color:var(--b);font-weight:600">catálogo completo no WhatsApp</a>.</p>
+<div class="tools">
+<input id="q" type="search" placeholder="Buscar capa, película, fone, perfume…" aria-label="Buscar produtos">
+<select id="sort" aria-label="Ordenar"><option value="rel">Destaques</option><option value="asc">Menor preço</option><option value="desc">Maior preço</option></select>
+</div>
+<div class="tools" id="cats" role="group" aria-label="Categorias" style="margin-top:-8px"></div>
+<div class="grid" id="grid"></div>
+</div>
+</section>
+
+<section class="cel band pad" id="celulares"><div class="wrap">
+<div>
+<span class="eyebrow">Celulares e assistência</span>
+<h2 style="margin-top:8px">Celular novo ou conserto, fale com quem entende.</h2>
+<p class="lead">A AH Store também trabalha com celulares e assistência técnica. Pergunte pelos modelos disponíveis ou peça um orçamento de reparo.</p>
+<div class="svc">
+<div><b>Celulares</b><span>Consulte modelos e cores</span></div>
+<div><b>Assistência</b><span>Orçamento pelo WhatsApp</span></div>
+</div>
+<div class="cta">
+<a class="btn w" id="celWa" href="https://wa.me/558694907832" target="_blank" rel="noopener">Consultar celulares</a>
+<a class="btn g" id="fixWa" href="https://wa.me/558694907832" target="_blank" rel="noopener">Pedir orçamento de conserto</a>
+</div>
+</div>
+<img src="img/iphone18.jpg" alt="Post da AH Store sobre as cores do iPhone 18 Pro Max">
+</div></section>
+
+<section class="visit band pad" id="loja"><div class="wrap">
+<div class="photos">
+<img src="img/fachada.jpg" alt="Fachada da AH Store com o logo e o telefone" style="object-position:left bottom">
+<img src="img/natal.jpg" alt="Interior da loja decorado para o Natal, com parede de capinhas">
+</div>
+<div>
+<span class="eyebrow">Onde nos encontrar</span>
+<h2 style="margin-top:8px">Visite a loja</h2>
+<div class="facts">
+<div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div><b>Endereço</b><span>Av. Celso Pinheiro, 206 · Cristo Rei · Teresina, PI</span></div></div>
+<div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div><b>WhatsApp</b><a href="https://wa.me/558694907832" target="_blank" rel="noopener">(86) 99490-7832</a></div></div>
+<div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg><div><b>Instagram</b><a href="https://www.instagram.com/ahstore_the/" target="_blank" rel="noopener">@ahstore_the</a></div></div>
+</div>
+<div class="cta"><a class="btn w" href="https://wa.me/c/558694907832" target="_blank" rel="noopener">Ver catálogo no WhatsApp</a><a class="btn b" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Celso%20Pinheiro%2C%20206%2C%20Cristo%20Rei%2C%20Teresina%20-%20PI" target="_blank" rel="noopener">Abrir no mapa</a></div>
+<div class="quotes">
+<div class="q">“Eu achei top demais o produto!! Com certeza vou indicar para meus amigos.”<small>Mensagem de cliente publicada no Instagram da loja</small></div>
+<div class="q">“Loja muito top.”<small>Mensagem de cliente publicada no Instagram da loja</small></div>
+</div>
+</div>
+</div></section>
+
+<section class="ig band pad"><div class="wrap">
+<div class="ighead">
+<div class="prof"><div class="av"><img src="img/placa.jpg" alt=""></div><div><h3 style="font-size:22px">@ahstore_the</h3><span style="color:#a2a9b6">Novidades e promoções saem primeiro no Instagram</span></div></div>
+<a class="btn b" href="https://www.instagram.com/ahstore_the/" target="_blank" rel="noopener">Seguir no Instagram</a>
+</div>
+<div class="feed" id="feed"></div>
+</div></section>
+
+<footer class="pad"><div class="wrap">
+<span><b>AH STORE®</b> · Acessórios, celulares e assistência</span>
+<span>Av. Celso Pinheiro, 206 · Cristo Rei · Teresina, PI</span>
+<span>WhatsApp (86) 99490-7832 · <a href="https://wa.me/c/558694907832" target="_blank" rel="noopener">Catálogo</a> · @ahstore_the</span>
+</div></footer>
+
+<div class="dim" id="dim"></div>
+<aside id="bag" aria-label="Sacola" aria-hidden="true">
+<div class="dh"><h3>Sua sacola</h3><button class="x" id="closeBag" aria-label="Fechar">×</button></div>
+<div class="items" id="items"></div>
+<div class="df">
+<div class="tot"><span>Total</span><div><span id="total">R$ 0,00</span><small id="totNote"></small></div></div>
+<input id="nome" placeholder="Seu nome" aria-label="Seu nome">
+<select id="entrega" aria-label="Como quer receber"><option>Retirar na loja</option><option>Entrega</option></select>
+<a class="send" id="sendWa" href="https://wa.me/558694907832" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Enviar pedido no WhatsApp</a>
+<button class="link" id="clear">Esvaziar sacola</button>
+</div>
+</aside>
+<dialog id="dlg" aria-label="Detalhes do produto"></dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const WA="558694907832";
+const wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+const P=[
+{id:"kit3",n:"Kit 3 capas de silicone",c:"Capas",img:"promo-3cases",t:"Promoção de dezembro",o:[["Android e iPhone até 16 Pro Max",20],["iPhone 17 em diante",28]],d:["3 capas de silicone, escolha as cores na loja","Oferta válida somente na loja física"]},
+{id:"capas",n:"Capas variadas",c:"Capas",img:"parede-cases",from:9,o:[["Informar modelo no atendimento",null]],d:["Capas a partir de R$ 9,00","Vários modelos e cores na parede da loja","Informe o modelo do seu celular"]},
+{id:"magsafe",n:"Capa Silicone Case MagSafe",c:"Capas",img:"magsafe",o:[["Consultar modelo",null]],d:["Silicone com ímã MagSafe","Várias cores","Informe o modelo do seu iPhone"]},
+{id:"rosa",n:"Capa de silicone com proteção de câmera",c:"Capas",img:"case-rosa",o:[["Consultar modelo",null]],d:["Silicone com aros de proteção nas lentes","Cores variadas"]},
+{id:"transp",n:"Capa transparente",c:"Capas",img:"capa-transparente",o:[["Consultar modelo",null]],d:["Transparente, mostra a cor do aparelho","Bordas de proteção"]},
+{id:"gear4",n:"Capa Gear4 Crystal Palace",c:"Capas",img:"gear4",o:[["Consultar modelo",null]],d:["Proteção contra impacto","Compatível com MagSafe"]},
+{id:"cord",n:"Capa com cordinha",c:"Capas",img:"case-cordinha",o:[["Consultar modelo",null]],d:["Combinações de capa e cordinha transversal","Várias cores"]},
+{id:"morango",n:"Capinhas 3D divertidas",c:"Capas",img:"case-morango",o:[["Consultar modelo",null]],d:["Modelos em 3D, como morango e personagens","Consulte a disponibilidade"]},
+{id:"espelho",n:"Cordinha de mão com espelho",c:"Capas",img:"cordinha-espelho",o:[["Consultar cor",null]],d:["Cordinha de mão com espelho em formato de coração","Várias cores"]},
+{id:"lente",n:"Película de câmera iPhone 17/18 Pro Max",c:"Películas",img:"peliculas-camera",o:[["Consultar cor",null]],d:["Proteção completa do módulo de câmera","Cores: azul, prata, preto, vinho e laranja"]},
+{id:"tela",n:"Películas de tela 3D, 9D e cerâmica",c:"Películas",img:"peliculas",o:[["Consultar modelo",null]],d:["Opções 3D, 9D e cerâmica","Informe o modelo do seu celular"]},
+{id:"power",n:"Power bank Peining 10.000 mAh",c:"Energia",img:"powerbank",from:79.9,o:[["Consultar modelo",null]],d:["Capacidade de 10.000 mAh","Carregamento rápido de até 22,5 W","Compacto, fácil de levar"]},
+{id:"hrebos",n:"Carregador Hrebos 30 W e cabos",c:"Energia",img:"hrebos",o:[["Carregador 30 W",null],["Cabo 27 W",null],["Cabo 100 W",null]],d:["Carregador de 30 W","Cabos de 27 W e 100 W"]},
+{id:"m10",n:"Fone sem fio M10",c:"Áudio e relógios",img:"fone-m10",o:[["Consultar cor",null]],d:["Fone true wireless com estojo","Indicador digital de bateria"]},
+{id:"beio",n:"Smartwatch Beio Mini",c:"Áudio e relógios",img:"beio-mini",o:[["Consultar cor",null]],d:["Smartwatch compacto","Acompanha pulseiras extras"]},
+{id:"casio",n:"Relógio Casio",c:"Áudio e relógios",img:"casio",o:[["Consultar modelo",null]],d:["Relógio analógico com pulseira de aço","Mostrador quadrado"]},
+{id:"mini",n:"Mini perfume árabe 35 ml",c:"Perfumes",img:"mini-perfume",t:"R$ 29,99",o:[["Consultar fragrância",29.99]],d:["Frasco de 35 ml, ideal para levar","Aromas marcantes inspirados em perfumes árabes"]},
+{id:"asad",n:"Perfume Asad Lattafa",c:"Perfumes",img:"asad-pai-filho",o:[["Pai · 100 ml",null],["Filho · 30 ml",null]],d:["Perfume árabe Lattafa","Versões de 100 ml e 30 ml"]},
+{id:"kit",n:"Kit presente premium",c:"Presentes",img:"kit-presente",o:[["Montar kit",null]],d:["Capa MagSafe, fone e smartwatch","Monte o seu presente com a equipe"]}
+];
+const FEED=["promo-3cases","bf-3cases","mini-perfume","powerbank","iphone18","kit-presente","logo","onde","metadinha","peliculas-camera"];
+const $=s=>document.querySelector(s);
+const brl=v=>v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+const find=id=>P.find(x=>x.id===id);
+const CATS=["Todos",...new Set(P.map(x=>x.c))];
+const low=x=>{const v=x.o.map(o=>o[1]).filter(v=>v!=null);return v.length?Math.min(...v):(x.from??null)};
+let cat="Todos",cart=[];
+try{cart=JSON.parse(localStorage.getItem("ah_cart3")||"[]").filter(b=>find(b.id))}catch(e){cart=[]}
+const save=()=>{try{localStorage.setItem("ah_cart3",JSON.stringify(cart))}catch(e){}};
+const toast=t=>{const el=$("#toast");el.textContent=t;el.classList.add("on");clearTimeout(toast.h);toast.h=setTimeout(()=>el.classList.remove("on"),1800)};
+const addItem=(id,k)=>{const f=cart.find(c=>c.id===id&&c.k===k);f?f.q++:cart.push({id,k,q:1});save();renderBag()};
+
+$("#heroWa").href=wa("Olá, AH Store! Vim pelo site e quero tirar uma dúvida.");
+$("#celWa").href=wa("Olá, AH Store! Vim pelo site e quero saber quais celulares vocês têm disponíveis.");
+$("#fixWa").href=wa("Olá, AH Store! Vim pelo site e quero um orçamento de conserto. Meu celular é: ");
+$("#feed").innerHTML=FEED.map(f=>`<a href="https://www.instagram.com/ahstore_the/" target="_blank" rel="noopener"><img src="img/${f}.jpg" alt="Post do Instagram da AH Store" loading="lazy"></a>`).join("");
+
+function renderCats(){$("#cats").innerHTML=CATS.map(c=>`<button class="chip" aria-pressed="${c===cat}" data-c="${c}">${c}</button>`).join("")}
+function priceHtml(x){const v=low(x);if(v==null)return `<span class="ask">Consulte o preço</span>`;
+  const many=x.from!=null||x.o.filter(o=>o[1]!=null).length>1;return `<div class="price">${many?"<small>a partir de </small>":""}${brl(v)}</div>`}
+function renderGrid(){
+  const q=$("#q").value.trim().toLowerCase(),so=$("#sort").value;
+  let L=P.filter(x=>(cat==="Todos"||x.c===cat)&&(x.n+" "+x.c+" "+x.d.join(" ")).toLowerCase().includes(q));
+  const val=x=>low(x)??Infinity;
+  if(so==="asc")L=[...L].sort((a,b)=>val(a)-val(b));
+  if(so==="desc")L=[...L].sort((a,b)=>(low(b)??-1)-(low(a)??-1));
+  $("#grid").innerHTML=L.length?L.map(x=>`<article class="card">
+<button class="pic" data-open="${x.id}" aria-label="Ver ${x.n}">${x.t?`<span class="tag">${x.t}</span>`:""}<img src="img/${x.img}.jpg" alt="${x.n}" loading="lazy"></button>
+<div class="info"><span class="c">${x.c}</span><h3>${x.n}</h3>${priceHtml(x)}
+<button class="go" data-open="${x.id}">${low(x)==null?"Ver e consultar":"Ver e comprar"}</button></div></article>`).join(""):`<div class="empty">Nenhum produto encontrado.</div>`;
+}
+function openProduct(id){
+  const x=find(id),dlg=$("#dlg");let k=0;
+  const draw=()=>{dlg.innerHTML=`<div class="pd"><img src="img/${x.img}.jpg" alt="${x.n}">
+<div class="body"><span style="color:var(--mut)">${x.c}</span><h3>${x.n}</h3>${priceHtml(x)}
+<div class="opts">${x.o.map((o,i)=>`<button data-k="${i}" aria-pressed="${i===k}"><span>${o[0]}</span><b>${o[1]!=null?brl(o[1]):(x.from!=null?"a partir de "+brl(x.from):"consultar")}</b></button>`).join("")}</div>
+<ul>${x.d.map(t=>`<li>${t}</li>`).join("")}</ul>
+<button class="send" id="dAdd" style="margin-top:auto;background:var(--b);color:#fff">Adicionar à sacola</button>
+<a class="link" style="text-align:center" href="${wa(`Olá, AH Store! Vim pelo site e quero saber mais sobre: ${x.n} (${x.o[k][0]}).`)}" target="_blank" rel="noopener">Perguntar sobre este produto no WhatsApp</a></div>
+<button class="x" id="dClose" aria-label="Fechar">×</button></div>`};
+  draw();
+  dlg.onclick=e=>{
+    if(e.target===dlg){dlg.close();return}
+    const o=e.target.closest("[data-k]");if(o){k=+o.dataset.k;draw();return}
+    if(e.target.closest("#dClose")){dlg.close();return}
+    if(e.target.closest("#dAdd")){addItem(x.id,k);dlg.close();toast("Adicionado à sacola")}
+  };
+  dlg.showModal();
+}
+function renderBag(){
+  let n=0,tot=0,ask=0;
+  const lines=cart.map(b=>{const x=find(b.id),o=x.o[b.k]||x.o[0];n+=b.q;
+    if(o[1]!=null)tot+=o[1]*b.q;else ask++;
+    return {b,x,o}});
+  $("#count").textContent=n;$("#total").textContent=brl(tot);
+  $("#totNote").textContent=ask?`+ ${ask} ${ask>1?"itens":"item"} com preço a consultar`:"";
+  $("#items").innerHTML=cart.length?lines.map(({b,x,o},i)=>`<div class="it"><img src="img/${x.img}.jpg" alt="">
+<div><strong>${x.n}</strong><small>${o[0]} · ${o[1]!=null?brl(o[1]):"preço a consultar"}</small></div>
+<div class="qty"><button data-i="${i}" data-d="-1" aria-label="Diminuir">−</button><span>${b.q}</span><button data-i="${i}" data-d="1" aria-label="Aumentar">+</button></div></div>`).join(""):`<div class="empty">Sua sacola está vazia.<br>Escolha um produto para começar.</div>`;
+  const nome=$("#nome").value.trim(),ent=$("#entrega").value;
+  const msg=`Olá, AH Store! ${nome?"Sou "+nome+". ":""}Vim pelo site e quero fazer este pedido:\n`+lines.map(({b,x,o})=>`• ${b.q}x ${x.n} (${o[0]})${o[1]!=null?" — "+brl(o[1]*b.q):" — preço a consultar"}`).join("\n")+`\nTotal: ${brl(tot)}${ask?" + itens a consultar":""}\nForma de receber: ${ent}`;
+  const s=$("#sendWa");s.href=wa(msg);s.setAttribute("aria-disabled",!cart.length);
+}
+function openBag(v){$("#bag").classList.toggle("on",v);$("#dim").classList.toggle("on",v);$("#bag").setAttribute("aria-hidden",!v)}
+
+$("#cats").addEventListener("click",e=>{const b=e.target.closest("[data-c]");if(!b)return;cat=b.dataset.c;renderCats();renderGrid()});
+$("#q").addEventListener("input",renderGrid);
+$("#sort").addEventListener("change",renderGrid);
+$("#grid").addEventListener("click",e=>{const b=e.target.closest("[data-open]");if(b)openProduct(b.dataset.open)});
+$("#items").addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(!b)return;const i=+b.dataset.i;cart[i].q+=+b.dataset.d;if(cart[i].q<1)cart.splice(i,1);save();renderBag()});
+$("#nome").addEventListener("input",renderBag);$("#entrega").addEventListener("change",renderBag);
+$("#clear").addEventListener("click",()=>{cart=[];save();renderBag()});
+$("#openBag").addEventListener("click",()=>openBag(true));
+$("#closeBag").addEventListener("click",()=>openBag(false));
+$("#dim").addEventListener("click",()=>openBag(false));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")openBag(false)});
+$("#promoBtn").addEventListener("click",()=>openProduct("kit3"));
+renderCats();renderGrid();renderBag();
+}
+</script>
+</body>
+</html>
