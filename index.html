@@ -237,7 +237,7 @@ dialog::backdrop{background:#000b}
 <section class="band pad" id="produtos">
 <div class="wrap">
 <h2>Produtos</h2>
-<p class="lead">Itens divulgados no Instagram da loja. Onde não há preço publicado, consulte pelo WhatsApp: a mensagem já sai pronta. Veja também o <a href="https://wa.me/c/558694907832" target="_blank" rel="noopener" style="color:var(--b);font-weight:600">catálogo completo no WhatsApp</a>.</p>
+<p class="lead">Itens do Instagram e do catálogo do WhatsApp da loja. Onde não há preço publicado, consulte pelo WhatsApp: a mensagem já sai pronta. Veja também o <a href="https://wa.me/c/558694907832" target="_blank" rel="noopener" style="color:var(--b);font-weight:600">catálogo completo no WhatsApp</a>.</p>
 <div class="tools">
 <input id="q" type="search" placeholder="Buscar capa, película, fone, perfume…" aria-label="Buscar produtos">
 <select id="sort" aria-label="Ordenar"><option value="rel">Destaques</option><option value="asc">Menor preço</option><option value="desc">Maior preço</option></select>
@@ -322,6 +322,10 @@ const P=[
 {id:"kit3",n:"Kit 3 capas de silicone",c:"Capas",img:"promo-3cases",t:"Promoção de dezembro",o:[["Android e iPhone até 16 Pro Max",20],["iPhone 17 em diante",28]],d:["3 capas de silicone, escolha as cores na loja","Oferta válida somente na loja física"]},
 {id:"capas",n:"Capas variadas",c:"Capas",img:"parede-cases",from:9,o:[["Informar modelo no atendimento",null]],d:["Capas a partir de R$ 9,00","Vários modelos e cores na parede da loja","Informe o modelo do seu celular"]},
 {id:"safira",n:"Silicone Case MagSafe com safira",c:"Capas",img:"safira-13-14",t:"Novo",o:[["iPhone 13/14",30,"safira-13-14"],["iPhone 15",30,"safira-15"],["iPhone 15 Pro Max",30,"safira-15pm"],["iPhone 18 Pro Max",30,"safira-18pm"],["Outro modelo",null,"magsafe"]],d:["Silicone com ímã MagSafe","Aros com safira na proteção das lentes","Cores como branco, rosa, preto, lilás, azul-marinho e pink, conforme o modelo","Informe a cor desejada no pedido"]},
+{id: "xspace", n: "Capa xSpace MagSafe", c: "Capas", img: "cat/xspace", o: [["Unidade", 48]], d: ["Compatível com MagSafe", "Acompanha película de privacidade"]},
+{id: "xspaceb", n: "Capa xSpace MagSafe Básica", c: "Capas", img: "cat/xspace-basica", o: [["Unidade", 38]], d: ["Compatível com MagSafe", "Acompanha proteção para câmera"]},
+{id: "camaleao", n: "Case Camaleão", c: "Capas", img: "cat/camaleao", o: [["Unidade", 50]], d: ["Acompanha proteção nas câmeras"]},
+{id: "couro", n: "Case de couro iPhone", c: "Capas", img: "cat/couro", o: [["Unidade", 55]], d: ["Capa de couro para iPhone", "Informe o modelo do seu celular"]},
 {id:"rosa",n:"Capa de silicone com proteção de câmera",c:"Capas",img:"case-rosa",o:[["Consultar modelo",null]],d:["Silicone com aros de proteção nas lentes","Cores variadas"]},
 {id:"transp",n:"Capa transparente",c:"Capas",img:"capa-transparente",o:[["Consultar modelo",null]],d:["Transparente, mostra a cor do aparelho","Bordas de proteção"]},
 {id:"gear4",n:"Capa Gear4 Crystal Palace",c:"Capas",img:"gear4",o:[["Consultar modelo",null]],d:["Proteção contra impacto","Compatível com MagSafe"]},
@@ -330,17 +334,49 @@ const P=[
 {id:"espelho",n:"Cordinha de mão com espelho",c:"Capas",img:"cordinha-espelho",o:[["Consultar cor",null]],d:["Cordinha de mão com espelho em formato de coração","Várias cores"]},
 {id:"lente",n:"Película de câmera iPhone 17/18 Pro Max",c:"Películas",img:"peliculas-camera",o:[["Consultar cor",null]],d:["Proteção completa do módulo de câmera","Cores: azul, prata, preto, vinho e laranja"]},
 {id:"tela",n:"Películas de tela 3D, 9D e cerâmica",c:"Películas",img:"peliculas",o:[["Consultar modelo",null]],d:["Opções 3D, 9D e cerâmica","Informe o modelo do seu celular"]},
-{id:"pbmag",n:"Power bank por indução MagSafe 5.000 mAh",c:"Energia",img:"powerbank-inducao",t:"Novo",o:[["5.000 mAh",80]],d:["Carregamento por indução, encaixe magnético MagSafe","Capacidade de 5.000 mAh","Leve e compacto"]},
-{id:"power",n:"Power bank Peining 10.000 mAh",c:"Energia",img:"powerbank",from:79.9,o:[["Consultar modelo",null]],d:["Capacidade de 10.000 mAh","Carregamento rápido de até 22,5 W","Compacto, fácil de levar"]},
-{id:"hrebos",n:"Carregador Hrebos 30 W e cabos",c:"Energia",img:"hrebos",o:[["Carregador 30 W",null],["Cabo 27 W",null],["Cabo 100 W",null]],d:["Carregador de 30 W","Cabos de 27 W e 100 W"]},
-{id:"airpods",n:"AirPods Pro 3ª geração",c:"Áudio e relógios",img:"airpods-pro",t:"90 dias de garantia",o:[["Branco",150]],d:["Fone sem fio com estojo de carregamento","90 dias de garantia"]},
-{id:"m10",n:"Fone sem fio M10",c:"Áudio e relógios",img:"fone-m10",o:[["Consultar cor",null]],d:["Fone true wireless com estojo","Indicador digital de bateria"]},
-{id:"be10",n:"Smartwatch BE10 Mini",c:"Áudio e relógios",img:"be10-mini",t:"Pulsos finos",o:[["38 mm",180]],d:["Caixa de 38 mm, perfeito para pulsos finos","Tela AMOLED","Marca Benedo"]},
-{id:"t800",n:"Smartwatch T800 Ultra",c:"Áudio e relógios",img:"t800",t:"Novo",o:[["44 mm · preto",140]],d:["Caixa de 44 mm","Tela grande de 2,01 polegadas","Com NFC"]},
-{id:"casio",n:"Relógio Casio",c:"Áudio e relógios",img:"casio-prata",o:[["Prata · WR 50M",89.99,"casio-prata"],["Preto quadrado",null,"casio"]],d:["Pulseira de aço e calendário","Modelo prata por R$ 89,99 ou 4x de R$ 30,00","Modelo preto quadrado: consultar preço"]},
+{id: "fonte", n: "Fonte Type-C turbo primeira linha", c: "Carregadores e energia", img: "cat/fonte-typec", o: [["Unidade", 80]], d: ["Carregamento turbo", "3 meses de garantia"]},
+{id: "cabotc", n: "Cabo Type-C primeira linha", c: "Carregadores e energia", img: "cat/cabo-typec", o: [["Unidade", 55]], d: ["3 meses de garantia"]},
+{id: "caboip", n: "Cabo Type-C para iPhone", c: "Carregadores e energia", img: "cat/cabo-iphone", o: [["Unidade", 35]], d: ["Cabo Type-C para iPhone"]},
+{id:"pbmag",n:"Power bank por indução MagSafe 5.000 mAh",c:"Carregadores e energia",img:"powerbank-inducao",t:"Novo",o:[["5.000 mAh",80]],d:["Carregamento por indução, encaixe magnético MagSafe","Capacidade de 5.000 mAh","Leve e compacto"]},
+{id:"power",n:"Power bank Peining 10.000 mAh",c:"Carregadores e energia",img:"powerbank",from:79.9,o:[["Consultar modelo",null]],d:["Capacidade de 10.000 mAh","Carregamento rápido de até 22,5 W","Compacto, fácil de levar"]},
+{id:"hrebos",n:"Carregador Hrebos 30 W e cabos",c:"Carregadores e energia",img:"hrebos",o:[["Carregador 30 W",null],["Cabo 27 W",null],["Cabo 100 W",null]],d:["Carregador de 30 W","Cabos de 27 W e 100 W"]},
+{id: "airpods", n: "AirPods Pro", c: "Fones", img: "airpods-pro", o: [["3ª geração", 150, "airpods-pro"], ["1ª geração", 150, "cat/airpods-pro1"]], d: ["3 meses (90 dias) de garantia", "Estojo de carregamento", "Cancelamento de ruído na 1ª geração, segundo o catálogo"], t: "Garantia de 90 dias"},
+{id: "airmax", n: "AirPods Pro Max", c: "Fones", img: "cat/airpods-max", o: [["Unidade", 195]], d: ["Headphone sem fio", "2 meses de garantia"]},
+{id: "airdots", n: "AirDots", c: "Fones", img: "cat/airdots", o: [["Unidade", 50]], d: ["Fone sem fio com estojo", "60 dias de garantia"]},
+{id:"m10",n:"Fone sem fio M10",c:"Fones",img:"fone-m10",o:[["Consultar cor",null]],d:["Fone true wireless com estojo","Indicador digital de bateria"]},
+{id:"be10",n:"Smartwatch BE10 Mini",c:"Relógios",img:"be10-mini",t:"Pulsos finos",o:[["38 mm",180]],d:["Caixa de 38 mm, perfeito para pulsos finos","Tela AMOLED","Marca Benedo"]},
+{id:"t800",n:"Smartwatch T800 Ultra",c:"Relógios",img:"t800",t:"Novo",o:[["44 mm · preto",140]],d:["Caixa de 44 mm","Tela grande de 2,01 polegadas","Com NFC"]},
+{id: "n10", n: "Smartwatch N10", c: "Relógios", img: "cat/n10", o: [["Unidade", 180]], d: ["Smartwatch completo"]},
+{id: "watch9", n: "Watch 9 Pro", c: "Relógios", img: "cat/watch9", o: [["Unidade", 225]], d: ["Smartwatch", "2 meses de garantia"]},
+{id: "x8", n: "Smartwatch X8 Ultra 49 mm", c: "Relógios", img: "cat/x8-ultra", o: [["Unidade", 235]], d: ["Caixa de 49 mm, modelo esportivo", "3 meses de garantia"]},
+{id: "gs10", n: "Smartwatch GS10 Mini 41 mm", c: "Relógios", img: "cat/gs10", o: [["Unidade", 235]], d: ["Caixa de 41 mm", "3 meses de garantia"]},
+{id:"casio",n:"Relógio Casio",c:"Relógios",img:"casio-prata",o:[["Prata · WR 50M",89.99,"casio-prata"],["Preto quadrado",null,"casio"]],d:["Pulseira de aço e calendário","Modelo prata por R$ 89,99 ou 4x de R$ 30,00","Modelo preto quadrado: consultar preço"]},
 {id:"mini",n:"Mini perfume árabe 35 ml",c:"Perfumes",img:"mini-perfume",t:"R$ 29,99",o:[["Consultar fragrância",29.99]],d:["Frasco de 35 ml, ideal para levar","Aromas marcantes inspirados em perfumes árabes"]},
-{id:"asad",n:"Perfume Asad Lattafa",c:"Perfumes",img:"asad-pai-filho",o:[["Pai · 100 ml",null],["Filho · 30 ml",null]],d:["Perfume árabe Lattafa","Versões de 100 ml e 30 ml"]},
 {id:"arabe30",n:"Perfume árabe 30 ml",c:"Perfumes",img:"yara-candy",t:"Novo",o:[["Yara Candy",95,"yara-candy"],["Yara",95,"yara"],["Khamrah Dukhan",95,"khamrah"]],d:["Perfumes árabes Lattafa em frasco de 30 ml","Qualquer uma das fragrâncias por R$ 95,00"]},
+{id: "asad", n: "Lattafa Asad", c: "Perfumes", img: "asad-pai-filho", o: [["Asad", 250, "cat/asad-cat"], ["Asad Filho · 30 ml", null, "asad-pai-filho"]], d: ["Perfume árabe Lattafa"]},
+{id: "yaracat", n: "Lattafa Yara", c: "Perfumes", img: "yara", o: [["Unidade", 290]], d: ["Perfume árabe"]},
+{id: "amethyst", n: "Amethyst", c: "Perfumes", img: "cat/amethyst", o: [["Unidade", 290]], d: ["Perfume árabe"]},
+{id: "badee", n: "Badee Al Oud", c: "Perfumes", img: "cat/badee", o: [["Unidade", 305]], d: ["Perfume árabe"]},
+{id: "bharara", n: "Bharara King", c: "Perfumes", img: "cat/bharara", o: [["Unidade", 420]], d: ["Perfume árabe"]},
+{id: "alameed", n: "Al Ameed", c: "Perfumes", img: "cat/alameed", o: [["Unidade", 285]], d: ["Perfume árabe"]},
+{id: "ghala", n: "Ghala", c: "Perfumes", img: "cat/ghala", o: [["Unidade", 240]], d: ["Perfume árabe"]},
+{id: "rouge", n: "La Rouge Baroque", c: "Perfumes", img: "cat/rouge", o: [["Unidade", 240]], d: ["Perfume árabe"]},
+{id: "jardin", n: "Jardin de Rêve", c: "Perfumes", img: "cat/jardin", o: [["Unidade", 240]], d: ["Perfume árabe"]},
+{id: "bayan", n: "Lattafa Bayan", c: "Perfumes", img: "cat/bayan", o: [["Unidade", 240]], d: ["Perfume árabe"]},
+{id: "perseus", n: "Perseus", c: "Perfumes", img: "cat/perseus", o: [["Unidade", 230]], d: ["Perfume árabe"]},
+{id: "rose", n: "Rose Mystery Intense", c: "Perfumes", img: "cat/rose", o: [["Unidade", 230]], d: ["Perfume árabe"]},
+{id: "gold", n: "Lattafa Gold", c: "Perfumes", img: "cat/gold", o: [["Unidade", 230]], d: ["Perfume árabe"]},
+{id: "shand", n: "Shand", c: "Perfumes", img: "cat/shand", o: [["Unidade", 215]], d: ["Perfume árabe"]},
+{id: "lattafa", n: "Lattafa", c: "Perfumes", img: "cat/lattafa", o: [["Unidade", 210]], d: ["Perfume árabe"]},
+{id: "capivara", n: "Capivara de pelúcia", c: "Pelúcias e variedades", img: "cat/capivara", o: [["Unidade", 80]], d: ["Pelúcia de capivara"]},
+{id: "chaveiro", n: "Chaveiro capivara de pelúcia", c: "Pelúcias e variedades", img: "cat/chaveiro-capivara", o: [["Unidade", 35]], d: ["Chaveiro de pelúcia"]},
+{id: "airtag2", n: "AirTag Peining S2", c: "Pelúcias e variedades", img: "cat/airtag-s2", o: [["Unidade", 58]], d: ["Rastreador para chaves, bolsas e malas"]},
+{id: "airtag1", n: "AirTag Peining S1", c: "Pelúcias e variedades", img: "cat/airtag-s1", o: [["Unidade", 50]], d: ["Rastreador para chaves, bolsas e malas"]},
+{id: "caderno", n: "Caderno Bobbie Goods", c: "Pelúcias e variedades", img: "cat/caderno", o: [["Unidade", 30]], d: ["Caderno de colorir"]},
+{id: "maquina", n: "Máquina de barbear", c: "Pelúcias e variedades", img: "cat/maquina", o: [["Unidade", 35]], d: ["Máquina de barbear"]},
+{id: "protetor", n: "Protetor de cabo", c: "Pelúcias e variedades", img: "cat/protetor", o: [["Unidade", 10]], d: ["Vários modelos"]},
+{id: "garrafas", n: "Garrafas térmicas premium", c: "Garrafas e copos", img: "cat/garrafas", o: [["Consultar tamanho", null]], d: ["Personalização inclusa", "Várias cores"]},
+{id: "copo", n: "Copo com canudo", c: "Garrafas e copos", img: "cat/copo", o: [["Unidade", 95]], d: ["Copo térmico com canudo"]},
 {id:"kit",n:"Kit presente premium",c:"Presentes",img:"kit-presente",o:[["Montar kit",null]],d:["Capa MagSafe, fone e smartwatch","Monte o seu presente com a equipe"]}
 ];
 const FEED=["promo-3cases","bf-3cases","mini-perfume","powerbank","iphone18","kit-presente","logo","onde","metadinha","peliculas-camera"];
@@ -378,10 +414,10 @@ function openProduct(id){
   const x=find(id),dlg=$("#dlg");let k=0;
   const draw=()=>{dlg.innerHTML=`<div class="pd"><img src="img/${x.o[k][2]||x.img}.jpg" alt="${x.n}">
 <div class="body"><span style="color:var(--mut)">${x.c}</span><h3>${x.n}</h3>${priceHtml(x)}
-<div class="opts">${x.o.map((o,i)=>`<button data-k="${i}" aria-pressed="${i===k}"><span>${o[0]}</span><b>${o[1]!=null?brl(o[1]):(x.from!=null?"a partir de "+brl(x.from):"consultar")}</b></button>`).join("")}</div>
+<div class="opts"${x.o.length===1&&x.o[0][0]==="Unidade"?" hidden":""}>${x.o.map((o,i)=>`<button data-k="${i}" aria-pressed="${i===k}"><span>${o[0]}</span><b>${o[1]!=null?brl(o[1]):(x.from!=null?"a partir de "+brl(x.from):"consultar")}</b></button>`).join("")}</div>
 <ul>${x.d.map(t=>`<li>${t}</li>`).join("")}</ul>
 <button class="send" id="dAdd" style="margin-top:auto;background:var(--b);color:#fff">Adicionar à sacola</button>
-<a class="link" style="text-align:center" href="${wa(`Olá, AH Store! Vim pelo site e quero saber mais sobre: ${x.n} (${x.o[k][0]}).`)}" target="_blank" rel="noopener">Perguntar sobre este produto no WhatsApp</a></div>
+<a class="link" style="text-align:center" href="${wa(`Olá, AH Store! Vim pelo site e quero saber mais sobre: ${x.n}${x.o[k][0]==="Unidade"?"":" ("+x.o[k][0]+")"}.`)}" target="_blank" rel="noopener">Perguntar sobre este produto no WhatsApp</a></div>
 <button class="x" id="dClose" aria-label="Fechar">×</button></div>`};
   draw();
   dlg.onclick=e=>{
@@ -400,10 +436,10 @@ function renderBag(){
   $("#count").textContent=n;$("#total").textContent=brl(tot);
   $("#totNote").textContent=ask?`+ ${ask} ${ask>1?"itens":"item"} com preço a consultar`:"";
   $("#items").innerHTML=cart.length?lines.map(({b,x,o},i)=>`<div class="it"><img src="img/${o[2]||x.img}.jpg" alt="">
-<div><strong>${x.n}</strong><small>${o[0]} · ${o[1]!=null?brl(o[1]):"preço a consultar"}</small></div>
+<div><strong>${x.n}</strong><small>${o[0]==="Unidade"?"":o[0]+" · "}${o[1]!=null?brl(o[1]):"preço a consultar"}</small></div>
 <div class="qty"><button data-i="${i}" data-d="-1" aria-label="Diminuir">−</button><span>${b.q}</span><button data-i="${i}" data-d="1" aria-label="Aumentar">+</button></div></div>`).join(""):`<div class="empty">Sua sacola está vazia.<br>Escolha um produto para começar.</div>`;
   const nome=$("#nome").value.trim(),ent=$("#entrega").value;
-  const msg=`Olá, AH Store! ${nome?"Sou "+nome+". ":""}Vim pelo site e quero fazer este pedido:\n`+lines.map(({b,x,o})=>`• ${b.q}x ${x.n} (${o[0]})${o[1]!=null?" — "+brl(o[1]*b.q):" — preço a consultar"}`).join("\n")+`\nTotal: ${brl(tot)}${ask?" + itens a consultar":""}\nForma de receber: ${ent}`;
+  const msg=`Olá, AH Store! ${nome?"Sou "+nome+". ":""}Vim pelo site e quero fazer este pedido:\n`+lines.map(({b,x,o})=>`• ${b.q}x ${x.n}${o[0]==="Unidade"?"":" ("+o[0]+")"}${o[1]!=null?" — "+brl(o[1]*b.q):" — preço a consultar"}`).join("\n")+`\nTotal: ${brl(tot)}${ask?" + itens a consultar":""}\nForma de receber: ${ent}`;
   const s=$("#sendWa");s.href=wa(msg);s.setAttribute("aria-disabled",!cart.length);
 }
 function openBag(v){$("#bag").classList.toggle("on",v);$("#dim").classList.toggle("on",v);$("#bag").setAttribute("aria-hidden",!v)}
