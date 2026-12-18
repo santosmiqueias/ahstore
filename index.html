@@ -424,6 +424,7 @@ const P=[
 {id:"kit3",n:"Kit 3 capas de silicone",c:"Capas",img:"promo-3cases",t:"Promoção de dezembro",o:[["Android e iPhone até 16 Pro Max",20],["iPhone 17 em diante",28]],d:["3 capas de silicone, escolha as cores na loja","Oferta válida somente na loja física"]},
 {id:"capas",n:"Capas variadas",c:"Capas",img:"parede-cases",from:9,o:[["Informar modelo no atendimento",null]],d:["Capas a partir de R$ 9,00","Vários modelos e cores na parede da loja","Informe o modelo do seu celular"]},
 {id:"safira",n:"Silicone Case MagSafe com safira",c:"Capas",img:"safira-13-14",t:"Novo",o:[["iPhone 13/14",30,"safira-13-14"],["iPhone 15",30,"safira-15"],["iPhone 15 Pro Max",30,"safira-15pm"],["iPhone 18 Pro Max",30,"safira-18pm"],["Outro modelo",null,"magsafe"]],d:["Silicone com ímã MagSafe","Aros com safira na proteção das lentes","Cores como branco, rosa, preto, lilás, azul-marinho e pink, conforme o modelo","Informe a cor desejada no pedido"]},
+{id:"agglass",n:"Capa AG Glass",c:"Capas",img:"novo/agglass",t:"Novo",o:[["Unidade",45]],d:["Capa de vidro fosco com proteção de câmera","Cores: branco, preto, lilás e roxo","Informe o modelo do iPhone no pedido"]},
 {id: "xspace", n: "Capa xSpace MagSafe", c: "Capas", img: "cat/xspace", o: [["Unidade", 48]], d: ["Compatível com MagSafe", "Acompanha película de privacidade"]},
 {id: "xspaceb", n: "Capa xSpace MagSafe Básica", c: "Capas", img: "cat/xspace-basica", o: [["Unidade", 38]], d: ["Compatível com MagSafe", "Acompanha proteção para câmera"]},
 {id: "camaleao", n: "Case Camaleão", c: "Capas", img: "cat/camaleao", o: [["Unidade", 50]], d: ["Acompanha proteção nas câmeras"]},
@@ -448,11 +449,12 @@ const P=[
 {id:"m10",n:"Fone sem fio M10",c:"Fones",img:"fone-m10",o:[["Consultar cor",null]],d:["Fone true wireless com estojo","Indicador digital de bateria"]},
 {id:"be10",n:"Smartwatch BE10 Mini",c:"Relógios",img:"be10-mini",t:"Pulsos finos",o:[["38 mm",180]],d:["Caixa de 38 mm, perfeito para pulsos finos","Tela AMOLED","Marca Benedo"]},
 {id:"t800",n:"Smartwatch T800 Ultra",c:"Relógios",img:"t800",t:"Novo",o:[["44 mm · preto",140]],d:["Caixa de 44 mm","Tela grande de 2,01 polegadas","Com NFC"]},
+{id:"verde",n:"Relógio clássico mostrador verde",c:"Relógios",img:"novo/relogio-verde",o:[["Unidade",165]],d:["Pulseira de aço estilo jubileu","Mostrador verde com data e luneta canelada"]},
 {id: "n10", n: "Smartwatch N10", c: "Relógios", img: "cat/n10", o: [["Unidade", 180]], d: ["Smartwatch completo"]},
 {id: "watch9", n: "Watch 9 Pro", c: "Relógios", img: "cat/watch9", o: [["Unidade", 225]], d: ["Smartwatch", "2 meses de garantia"]},
 {id: "x8", n: "Smartwatch X8 Ultra 49 mm", c: "Relógios", img: "cat/x8-ultra", o: [["Unidade", 235]], d: ["Caixa de 49 mm, modelo esportivo", "3 meses de garantia"]},
 {id: "gs10", n: "Smartwatch GS10 Mini 41 mm", c: "Relógios", img: "cat/gs10", o: [["Unidade", 235]], d: ["Caixa de 41 mm", "3 meses de garantia"]},
-{id:"casio",n:"Relógio Casio",c:"Relógios",img:"casio-prata",o:[["Prata · WR 50M",89.99,"casio-prata"],["Preto quadrado",null,"casio"]],d:["Pulseira de aço e calendário","Modelo prata por R$ 89,99 ou 4x de R$ 30,00","Modelo preto quadrado: consultar preço"]},
+{id:"casio",n:"Relógio Casio unissex",c:"Relógios",img:"novo/casio-q-dourado",t:"Novo",o:[["Quadrado dourado",90,"novo/casio-q-dourado"],["Quadrado preto",90,"novo/casio-q-preto"],["Quadrado prata com fundo preto",90,"novo/casio-q-prata"],["Redondo prata · WR 50M",89.99,"novo/casio-redondo"]],d:["Pulseira de aço","Mostrador com data","Modelo unissex"]},
 {id:"mini",n:"Mini perfume árabe 35 ml",c:"Perfumes",img:"mini-perfume",t:"R$ 29,99",o:[["Consultar fragrância",29.99]],d:["Frasco de 35 ml, ideal para levar","Aromas marcantes inspirados em perfumes árabes"]},
 {id:"arabe30",n:"Perfume árabe 30 ml",c:"Perfumes",img:"yara-candy",t:"Novo",o:[["Yara Candy",95,"yara-candy"],["Yara",95,"yara"],["Khamrah Dukhan",95,"khamrah"]],d:["Perfumes árabes Lattafa em frasco de 30 ml","Qualquer uma das fragrâncias por R$ 95,00"]},
 {id: "asad", n: "Lattafa Asad", c: "Perfumes", img: "lattafa/asad", o: [["Asad · 100 ml", 250, "lattafa/asad"], ["Asad Filho · 30 ml", null, "asad-pai-filho"]], d: ["Perfume árabe Lattafa, frasco preto com detalhes dourados","Eau de parfum"]},
@@ -500,7 +502,7 @@ $("#feed").innerHTML=FEED.map(f=>`<a href="https://www.instagram.com/ahstore_the
 
 const CIMG={"Capas":"safira-15","Películas":"peliculas-camera","Carregadores e energia":"powerbank-inducao","Fones":"airpods-pro","Relógios":"be10-mini","Perfumes":"yara-candy","Pelúcias e variedades":"cat/capivara","Garrafas e copos":"cat/garrafas","Presentes":"kit-presente"};
 const SHORT={"Carregadores e energia":"Carregadores","Pelúcias e variedades":"Variedades","Garrafas e copos":"Garrafas"};
-const FEAT=["safira","be10","airpods","pbmag","yaracat","x8","casio","asad","fonte","t800"];
+const FEAT=["safira","casio","agglass","be10","airpods","pbmag","yaracat","x8","verde","asad","fonte","t800"];
 const SHOW=[["safira","safira-15pm"],["be10"],["yaracat"]];
 const minCat=c=>Math.min(...P.filter(x=>x.c===c).map(low).filter(v=>v!=null));
 const CL=CATS.slice(1);
