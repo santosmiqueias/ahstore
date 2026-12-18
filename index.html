@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AH Store | Acessórios e Celulares em Teresina</title>
-<meta name="claude:search" content="Loja online da AH Store, acessórios, celulares e assistência em Teresina, com fotos reais dos produtos. O visitante navega por categorias, vê destaques, capas, películas, carregadores, fones, smartwatches e perfumes árabes, monta a sacola e envia o pedido pelo WhatsApp. Visual de grande loja de tecnologia, preto com azul elétrico e vitrines em fundo claro.">
+<meta name="claude:search" content="Loja online da AH Store, acessórios, celulares e assistência em Teresina, com fotos reais dos produtos. O visitante navega por categorias, vê destaques, capas, películas, carregadores, fones, smartwatches e perfumes árabes, monta a sacola e paga no próprio site pelo Mercado Pago (cartão, Pix ou boleto) ou envia o pedido pelo WhatsApp. Visual de grande loja de tecnologia, preto com azul elétrico e vitrines em fundo claro.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -239,6 +239,16 @@ aside.on{transform:none}
 .send{background:var(--wa);color:#05240f;border:0;border-radius:999px;min-height:54px;font-weight:700;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:8px}
 .send svg{width:22px;height:22px}
 .send[aria-disabled=true]{opacity:.5;pointer-events:none}
+.send.alt{background:transparent;border:1px solid var(--line);color:var(--ink);min-height:48px;font-weight:600}
+.send.alt svg{color:#1faa52}
+.pay{background:var(--b);color:#fff;border:0;border-radius:999px;min-height:56px;font-weight:700;font-size:17px;display:flex;align-items:center;justify-content:center;gap:10px}
+.pay:hover{background:var(--b2)}.pay svg{width:20px;height:20px}
+.pay:disabled{opacity:.5;cursor:not-allowed}
+.pnote{color:var(--mut);font-size:13px;text-align:center;margin-top:-4px}
+.ok{padding:34px;display:grid;gap:14px;text-align:center;justify-items:center}
+.ok i{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:30px;color:#fff;background:#1faa52}
+.ok i.w{background:#e8a317}.ok i.f{background:#d93636}
+.ok p{margin:0;color:var(--mut);max-width:30em}
 .link{background:transparent;border:0;color:var(--mut);text-decoration:underline;min-height:40px}
 dialog{border:0;border-radius:28px;padding:0;width:min(960px,calc(100% - 24px));background:var(--bg);color:var(--ink);overflow:hidden}
 dialog::backdrop{background:#000c;backdrop-filter:blur(4px)}
@@ -407,9 +417,13 @@ dialog::backdrop{background:#000c;backdrop-filter:blur(4px)}
 <div class="items" id="items"></div>
 <div class="df">
 <div class="tot"><span>Total</span><div><span id="total">R$ 0,00</span><small id="totNote"></small></div></div>
-<input id="nome" placeholder="Seu nome" aria-label="Seu nome">
-<select id="entrega" aria-label="Como quer receber"><option>Retirar na loja</option><option>Entrega</option></select>
-<a class="send" id="sendWa" href="https://wa.me/558694907832" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Enviar pedido no WhatsApp</a>
+<input id="nome" placeholder="Seu nome" aria-label="Seu nome" autocomplete="name">
+<input id="tel" type="tel" placeholder="Seu WhatsApp com DDD" aria-label="Seu WhatsApp com DDD" autocomplete="tel" inputmode="tel">
+<select id="entrega" aria-label="Como quer receber"><option>Retirar na loja</option><option>Entrega em Teresina</option></select>
+<input id="endereco" placeholder="Endereço de entrega" aria-label="Endereço de entrega" autocomplete="street-address" hidden>
+<button class="pay" id="pay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Pagar no site</button>
+<small class="pnote" id="payNote">Cartão de crédito, Pix ou boleto, com pagamento seguro pelo Mercado Pago.</small>
+<a class="send alt" id="sendWa" href="https://wa.me/558694907832" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Prefiro finalizar pelo WhatsApp</a>
 <button class="link" id="clear">Esvaziar sacola</button>
 </div>
 </aside>
@@ -545,9 +559,48 @@ function renderBag(){
   $("#items").innerHTML=cart.length?lines.map(({b,x,o},i)=>`<div class="it"><img src="img/${o[2]||x.img}.jpg" alt="">
 <div><strong>${x.n}</strong><small>${o[0]==="Unidade"?"":o[0]+" · "}${o[1]!=null?brl(o[1]):"preço a consultar"}</small></div>
 <div class="qty"><button data-i="${i}" data-d="-1" aria-label="Diminuir">−</button><span>${b.q}</span><button data-i="${i}" data-d="1" aria-label="Aumentar">+</button></div></div>`).join(""):`<div class="empty">Sua sacola está vazia.<br>Escolha um produto para começar.</div>`;
-  const nome=$("#nome").value.trim(),ent=$("#entrega").value;
-  const msg=`Olá, AH Store! ${nome?"Sou "+nome+". ":""}Vim pelo site e quero fazer este pedido:\n`+lines.map(({b,x,o})=>`• ${b.q}x ${x.n}${o[0]==="Unidade"?"":" ("+o[0]+")"}${o[1]!=null?" — "+brl(o[1]*b.q):" — preço a consultar"}`).join("\n")+`\nTotal: ${brl(tot)}${ask?" + itens a consultar":""}\nForma de receber: ${ent}`;
-  const s=$("#sendWa");s.href=wa(msg);s.setAttribute("aria-disabled",!cart.length);
+  const ent=$("#entrega").value;$("#endereco").hidden=!ent.startsWith("Entrega");
+  const s=$("#sendWa");s.href=wa(orderMsg(lines,tot,ask,""));s.setAttribute("aria-disabled",!cart.length);
+  const pay=$("#pay");pay.disabled=!cart.length||ask>0;
+  $("#payNote").textContent=ask?"Itens com preço a consultar são finalizados pelo WhatsApp.":"Cartão de crédito, Pix ou boleto, com pagamento seguro pelo Mercado Pago.";
+}
+function orderMsg(lines,tot,ask,pedido){
+  const nome=$("#nome").value.trim(),tel=$("#tel").value.trim(),ent=$("#entrega").value,end=$("#endereco").value.trim();
+  return `Olá, AH Store! ${nome?"Sou "+nome+". ":""}${pedido?"Paguei pelo site o pedido "+pedido+":":"Vim pelo site e quero fazer este pedido:"}\n`+lines.map(({b,x,o})=>`• ${b.q}x ${x.n}${o[0]==="Unidade"?"":" ("+o[0]+")"}${o[1]!=null?" — "+brl(o[1]*b.q):" — preço a consultar"}`).join("\n")+`\nTotal: ${brl(tot)}${ask?" + itens a consultar":""}\nForma de receber: ${ent}${ent.startsWith("Entrega")&&end?" — "+end:""}${tel?"\nMeu WhatsApp: "+tel:""}`;
+}
+const bagLines=()=>{let tot=0,ask=0;const lines=cart.map(b=>{const x=find(b.id),o=x.o[b.k]||x.o[0];if(o[1]!=null)tot+=o[1]*b.q;else ask++;return {b,x,o}});return {lines,tot,ask}};
+const API=/\.vercel\.app$/.test(location.hostname)?"":"https://ahstore-loja.vercel.app";
+async function pay(){
+  const nome=$("#nome").value.trim(),tel=$("#tel").value.trim(),ent=$("#entrega").value,end=$("#endereco").value.trim();
+  if(!nome){toast("Informe seu nome");$("#nome").focus();return}
+  if(tel.replace(/\D/g,"").length<10){toast("Informe seu WhatsApp com DDD");$("#tel").focus();return}
+  if(ent.startsWith("Entrega")&&!end){toast("Informe o endereço de entrega");$("#endereco").focus();return}
+  const b=$("#pay"),t=b.innerHTML;b.disabled=true;b.textContent="Abrindo pagamento…";
+  try{
+    const r=await fetch(API+"/api/checkout",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({itens:cart.map(c=>({id:c.id,k:c.k,q:c.q})),nome,tel,entrega:ent,endereco:end})});
+    const d=await r.json().catch(()=>({}));
+    if(!r.ok||!d.url)throw new Error(d.erro||"Não foi possível abrir o pagamento. Tente de novo ou finalize pelo WhatsApp.");
+    const {lines,tot}=bagLines();
+    try{localStorage.setItem("ah_pedido",JSON.stringify({pedido:d.pedido,msg:orderMsg(lines,tot,0,d.pedido)}))}catch(e){}
+    location.href=d.url;
+  }catch(e){toast(e.message);b.innerHTML=t;b.disabled=false}
+}
+function returnFromPayment(){
+  const q=new URLSearchParams(location.search),st=q.get("pagamento");if(!st)return;
+  let saved={};try{saved=JSON.parse(localStorage.getItem("ah_pedido")||"{}")}catch(e){}
+  const pedido=(q.get("pedido")||saved.pedido||"").replace(/[^A-Z0-9]/gi,"");
+  const msg=saved.msg||`Olá, AH Store! Fiz o pagamento do pedido ${pedido} pelo site.`;
+  const V={aprovado:["✓","","Pagamento aprovado!",`Recebemos o pagamento do pedido ${pedido}. Envie o pedido no WhatsApp para combinar a retirada ou a entrega.`],
+    pendente:["…","w","Pagamento em processamento",`O pedido ${pedido} está aguardando a confirmação do pagamento (Pix ou boleto podem levar alguns minutos). Avise a loja pelo WhatsApp.`],
+    falhou:["!","f","Pagamento não concluído","O pagamento não foi aprovado. Você pode tentar de novo pela sacola ou finalizar pelo WhatsApp."]}[st];
+  if(!V)return;
+  if(st==="aprovado"){cart=[];save();renderBag()}
+  const dlg=$("#dlg");
+  dlg.innerHTML=`<div class="ok"><i class="${V[1]}">${V[0]}</i><h3 style="font-size:26px">${V[2]}</h3><p>${V[3]}</p>
+<a class="send" style="width:100%;max-width:360px" href="${wa(st==="falhou"?"Olá, AH Store! Tentei pagar pelo site e não consegui. Pode me ajudar?":msg)}" target="_blank" rel="noopener">${st==="falhou"?"Falar com a loja no WhatsApp":"Enviar pedido no WhatsApp"}</a>
+<button class="link" id="okClose">Continuar comprando</button></div>`;
+  dlg.onclick=e=>{if(e.target===dlg||e.target.closest("#okClose"))dlg.close()};
+  dlg.showModal();history.replaceState(null,"",location.pathname);
 }
 function openBag(v){$("#bag").classList.toggle("on",v);$("#dim").classList.toggle("on",v);$("#bag").setAttribute("aria-hidden",!v)}
 
@@ -562,14 +615,14 @@ $("#q").addEventListener("input",renderGrid);
 $("#sort").addEventListener("change",renderGrid);
 $("#grid").addEventListener("click",e=>{const b=e.target.closest("[data-open]");if(b)openProduct(b.dataset.open)});
 $("#items").addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(!b)return;const i=+b.dataset.i;cart[i].q+=+b.dataset.d;if(cart[i].q<1)cart.splice(i,1);save();renderBag()});
-$("#nome").addEventListener("input",renderBag);$("#entrega").addEventListener("change",renderBag);
+$("#nome").addEventListener("input",renderBag);$("#tel").addEventListener("input",renderBag);$("#endereco").addEventListener("input",renderBag);$("#pay").addEventListener("click",pay);$("#entrega").addEventListener("change",renderBag);
 $("#clear").addEventListener("click",()=>{cart=[];save();renderBag()});
 $("#openBag").addEventListener("click",()=>openBag(true));
 $("#closeBag").addEventListener("click",()=>openBag(false));
 $("#dim").addEventListener("click",()=>openBag(false));
 document.addEventListener("keydown",e=>{if(e.key==="Escape")openBag(false)});
 $("#promoBtn").addEventListener("click",()=>openProduct("kit3"));
-renderCats();renderGrid();renderBag();
+renderCats();renderGrid();renderBag();returnFromPayment();
 }
 </script>
 </body>

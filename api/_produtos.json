@@ -1,0 +1,499 @@
+{
+ "kit3": {
+  "n": "Kit 3 capas de silicone",
+  "o": [
+   [
+    "Android e iPhone até 16 Pro Max",
+    20
+   ],
+   [
+    "iPhone 17 em diante",
+    28
+   ]
+  ]
+ },
+ "capas": {
+  "n": "Capas variadas",
+  "o": [
+   [
+    "Informar modelo no atendimento",
+    null
+   ]
+  ]
+ },
+ "safira": {
+  "n": "Silicone Case MagSafe com safira",
+  "o": [
+   [
+    "iPhone 13/14",
+    30
+   ],
+   [
+    "iPhone 15",
+    30
+   ],
+   [
+    "iPhone 15 Pro Max",
+    30
+   ],
+   [
+    "iPhone 18 Pro Max",
+    30
+   ],
+   [
+    "Outro modelo",
+    null
+   ]
+  ]
+ },
+ "agglass": {
+  "n": "Capa AG Glass",
+  "o": [
+   [
+    "Unidade",
+    45
+   ]
+  ]
+ },
+ "xspace": {
+  "n": "Capa xSpace MagSafe",
+  "o": [
+   [
+    "Unidade",
+    48
+   ]
+  ]
+ },
+ "xspaceb": {
+  "n": "Capa xSpace MagSafe Básica",
+  "o": [
+   [
+    "Unidade",
+    38
+   ]
+  ]
+ },
+ "couro": {
+  "n": "Case de couro iPhone",
+  "o": [
+   [
+    "Unidade",
+    55
+   ]
+  ]
+ },
+ "rosa": {
+  "n": "Capa de silicone com proteção de câmera",
+  "o": [
+   [
+    "Consultar modelo",
+    null
+   ]
+  ]
+ },
+ "transp": {
+  "n": "Capa transparente",
+  "o": [
+   [
+    "Consultar modelo",
+    null
+   ]
+  ]
+ },
+ "gear4": {
+  "n": "Capa Gear4 Crystal Palace",
+  "o": [
+   [
+    "Consultar modelo",
+    null
+   ]
+  ]
+ },
+ "cord": {
+  "n": "Capa com cordinha",
+  "o": [
+   [
+    "Consultar modelo",
+    null
+   ]
+  ]
+ },
+ "morango": {
+  "n": "Capinhas 3D divertidas",
+  "o": [
+   [
+    "Consultar modelo",
+    null
+   ]
+  ]
+ },
+ "espelho": {
+  "n": "Cordinha de mão com espelho",
+  "o": [
+   [
+    "Consultar cor",
+    null
+   ]
+  ]
+ },
+ "lente": {
+  "n": "Película de câmera iPhone 17/18 Pro Max",
+  "o": [
+   [
+    "Consultar cor",
+    null
+   ]
+  ]
+ },
+ "tela": {
+  "n": "Películas de tela 3D, 9D e cerâmica",
+  "o": [
+   [
+    "Consultar modelo",
+    null
+   ]
+  ]
+ },
+ "fonte": {
+  "n": "Fonte Type-C turbo primeira linha",
+  "o": [
+   [
+    "Unidade",
+    80
+   ]
+  ]
+ },
+ "cabotc": {
+  "n": "Cabo Type-C primeira linha",
+  "o": [
+   [
+    "Unidade",
+    55
+   ]
+  ]
+ },
+ "caboip": {
+  "n": "Cabo Type-C para iPhone",
+  "o": [
+   [
+    "Unidade",
+    35
+   ]
+  ]
+ },
+ "pbmag": {
+  "n": "Power bank por indução MagSafe 5.000 mAh",
+  "o": [
+   [
+    "5.000 mAh",
+    80
+   ]
+  ]
+ },
+ "power": {
+  "n": "Power bank Peining 10.000 mAh",
+  "o": [
+   [
+    "Consultar modelo",
+    null
+   ]
+  ]
+ },
+ "hrebos": {
+  "n": "Carregador Hrebos 30 W e cabos",
+  "o": [
+   [
+    "Carregador 30 W",
+    null
+   ],
+   [
+    "Cabo 27 W",
+    null
+   ],
+   [
+    "Cabo 100 W",
+    null
+   ]
+  ]
+ },
+ "airpods": {
+  "n": "AirPods Pro",
+  "o": [
+   [
+    "3ª geração",
+    150
+   ],
+   [
+    "1ª geração",
+    150
+   ]
+  ]
+ },
+ "m10": {
+  "n": "Fone sem fio M10",
+  "o": [
+   [
+    "Consultar cor",
+    null
+   ]
+  ]
+ },
+ "be10": {
+  "n": "Smartwatch BE10 Mini",
+  "o": [
+   [
+    "38 mm",
+    180
+   ]
+  ]
+ },
+ "t800": {
+  "n": "Smartwatch T800 Ultra",
+  "o": [
+   [
+    "44 mm · preto",
+    140
+   ]
+  ]
+ },
+ "verde": {
+  "n": "Relógio clássico mostrador verde",
+  "o": [
+   [
+    "Unidade",
+    165
+   ]
+  ]
+ },
+ "n10": {
+  "n": "Smartwatch N10",
+  "o": [
+   [
+    "Unidade",
+    180
+   ]
+  ]
+ },
+ "watch9": {
+  "n": "Watch 9 Pro",
+  "o": [
+   [
+    "Unidade",
+    225
+   ]
+  ]
+ },
+ "x8": {
+  "n": "Smartwatch X8 Ultra 49 mm",
+  "o": [
+   [
+    "Unidade",
+    235
+   ]
+  ]
+ },
+ "gs10": {
+  "n": "Smartwatch GS10 Mini 41 mm",
+  "o": [
+   [
+    "Unidade",
+    235
+   ]
+  ]
+ },
+ "casio": {
+  "n": "Relógio Casio unissex",
+  "o": [
+   [
+    "Quadrado dourado",
+    90
+   ],
+   [
+    "Quadrado preto",
+    90
+   ],
+   [
+    "Quadrado prata com fundo preto",
+    90
+   ],
+   [
+    "Redondo prata · WR 50M",
+    90
+   ]
+  ]
+ },
+ "mini": {
+  "n": "Mini perfume árabe 35 ml",
+  "o": [
+   [
+    "Consultar fragrância",
+    29.99
+   ]
+  ]
+ },
+ "arabe30": {
+  "n": "Perfume árabe 30 ml",
+  "o": [
+   [
+    "Yara Candy",
+    95
+   ],
+   [
+    "Yara",
+    95
+   ],
+   [
+    "Khamrah Dukhan",
+    95
+   ]
+  ]
+ },
+ "asad": {
+  "n": "Lattafa Asad",
+  "o": [
+   [
+    "Asad · 100 ml",
+    250
+   ],
+   [
+    "Asad Filho · 30 ml",
+    null
+   ]
+  ]
+ },
+ "yaracat": {
+  "n": "Lattafa Yara",
+  "o": [
+   [
+    "Unidade",
+    290
+   ]
+  ]
+ },
+ "amethyst": {
+  "n": "Lattafa Badee Al Oud Amethyst",
+  "o": [
+   [
+    "Unidade",
+    290
+   ]
+  ]
+ },
+ "badee": {
+  "n": "Lattafa Badee Al Oud Noble Blush",
+  "o": [
+   [
+    "Unidade",
+    305
+   ]
+  ]
+ },
+ "bharara": {
+  "n": "Bharara King",
+  "o": [
+   [
+    "Unidade",
+    420
+   ]
+  ]
+ },
+ "alameed": {
+  "n": "Lattafa Pride Al Ameed",
+  "o": [
+   [
+    "Unidade",
+    285
+   ]
+  ]
+ },
+ "rouge": {
+  "n": "Maison Alhambra La Rouge Baroque",
+  "o": [
+   [
+    "Unidade",
+    240
+   ]
+  ]
+ },
+ "jardin": {
+  "n": "Maison Alhambra Jardin de Rêve",
+  "o": [
+   [
+    "Unidade",
+    240
+   ]
+  ]
+ },
+ "bayan": {
+  "n": "Lattafa Bayaan",
+  "o": [
+   [
+    "Unidade",
+    240
+   ]
+  ]
+ },
+ "perseus": {
+  "n": "Maison Alhambra Perseus",
+  "o": [
+   [
+    "Unidade",
+    230
+   ]
+  ]
+ },
+ "shand": {
+  "n": "Lattafa Shahd",
+  "o": [
+   [
+    "Unidade",
+    215
+   ]
+  ]
+ },
+ "maquina": {
+  "n": "Máquina de barbear",
+  "o": [
+   [
+    "Unidade",
+    35
+   ]
+  ]
+ },
+ "protetor": {
+  "n": "Protetor de fonte e cabo",
+  "o": [
+   [
+    "Unidade",
+    40
+   ]
+  ]
+ },
+ "garrafas": {
+  "n": "Garrafas térmicas premium",
+  "o": [
+   [
+    "Consultar tamanho",
+    null
+   ]
+  ]
+ },
+ "copo": {
+  "n": "Copo com canudo",
+  "o": [
+   [
+    "Unidade",
+    95
+   ]
+  ]
+ },
+ "kit": {
+  "n": "Kit presente premium",
+  "o": [
+   [
+    "Montar kit",
+    null
+   ]
+  ]
+ }
+}
